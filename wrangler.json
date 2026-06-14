@@ -1,0 +1,17 @@
+{
+  "name": "game-sockets",
+  "compatibility_date": "2024-09-01",
+  "main": "index.js",
+  "no_bundle": true,
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "GAME_ROOM",
+        "class_name": "GameRoom"
+      }
+    ]
+  },
+  "observability": {
+    "enabled": true
+  }
+}
